@@ -1,0 +1,10 @@
+{
+  "divergences": 0,
+  "max_rhat": 1.0017587795,
+  "min_ess_bulk": 1487.8691106255,
+  "min_ess_tail": 733.5104928644,
+  "minimum_bfmi": 0.7450378507890242,
+  "chains": 4,
+  "draws_per_chain": 2000,
+  "gate_passed": true
+}

@@ -1,0 +1,374 @@
+[
+  {
+    "model": "original_P1_2D_ALR_hierarchy_priors_preserved",
+    "training_clusters": [
+      "FLORIDA_AS_GREENHOUSE_PROGRAM",
+      "N25_010_Cd_compost_calcareous_soil_incubation",
+      "P1V12_081_Cr_pH_incubation_150d",
+      "UNIQUE_BP005",
+      "UNIQUE_JHM2014_ASPB"
+    ],
+    "n_states": 66,
+    "input_sha256": "534c711ec2e9763f81c37e271fa256db189d4e762c12288273034a67217064bc",
+    "model_graph_sha256": "0173f1a0e127a82064c0f4d1552f28ca1eeae963cce5ef8e1d9b0a8705f0bcdb",
+    "draws": 2000,
+    "tune": 1000,
+    "chains": 4,
+    "seed": 202610070,
+    "target_accept": 0.95,
+    "seconds": 133.1260106563568,
+    "pymc": "5.28.5",
+    "arviz": "0.23.4",
+    "nutpie": "0.16.11",
+    "training_anchors_in_likelihood": true,
+    "heldout_anchors_used_only_in_prediction": true,
+    "holdout_or_wetland_used_in_fitting": false,
+    "convergence": {
+      "divergences": 0,
+      "max_rhat": 1.0014745695,
+      "min_ess_bulk": 2024.8000785505,
+      "min_ess_tail": 1414.9077797271,
+      "minimum_bfmi": 0.8074001116294038,
+      "chains": 4,
+      "draws_per_chain": 2000,
+      "gate_passed": true
+    },
+    "test_name": "fold_1",
+    "test_programs": [
+      "FEIZI_SLUDGE_NP_CLAY_2018"
+    ],
+    "test_postanchor_n": 16,
+    "training_only_scaling": {
+      "response_iqr": 2.088725597092731,
+      "response_sd": 1.0861605595030024,
+      "baseline_tercile_cuts": [
+        1.9367076584923595,
+        2.705630315779363
+      ],
+      "time_tercile_cuts_days": [
+        56.0,
+        182.62499999999983
+      ],
+      "ood_medians": [
+        2.219843357797086,
+        4.51085950651685
+      ],
+      "ood_iqrs": [
+        1.0278183967601389,
+        1.4036861038317596
+      ],
+      "ood_train95_cut": 1.7644382139415198,
+      "threshold_source": "outer_training_clusters_only"
+    }
+  },
+  {
+    "model": "original_P1_2D_ALR_hierarchy_priors_preserved",
+    "training_clusters": [
+      "FEIZI_SLUDGE_NP_CLAY_2018",
+      "N25_010_Cd_compost_calcareous_soil_incubation",
+      "P1V12_081_Cr_pH_incubation_150d",
+      "UNIQUE_BP005",
+      "UNIQUE_JHM2014_ASPB"
+    ],
+    "n_states": 82,
+    "input_sha256": "3f9c250c19c32e73d9d7ca14246d7303030532b93d434b0aef36953c370d19ef",
+    "model_graph_sha256": "0173f1a0e127a82064c0f4d1552f28ca1eeae963cce5ef8e1d9b0a8705f0bcdb",
+    "draws": 2000,
+    "tune": 1000,
+    "chains": 4,
+    "seed": 202610071,
+    "target_accept": 0.95,
+    "seconds": 135.40751767158508,
+    "pymc": "5.28.5",
+    "arviz": "0.23.4",
+    "nutpie": "0.16.11",
+    "training_anchors_in_likelihood": true,
+    "heldout_anchors_used_only_in_prediction": true,
+    "holdout_or_wetland_used_in_fitting": false,
+    "convergence": {
+      "divergences": 0,
+      "max_rhat": 1.0021356332,
+      "min_ess_bulk": 2057.2513220036,
+      "min_ess_tail": 1652.6224647955,
+      "minimum_bfmi": 0.7901276495888215,
+      "chains": 4,
+      "draws_per_chain": 2000,
+      "gate_passed": true
+    },
+    "test_name": "fold_2",
+    "test_programs": [
+      "FLORIDA_AS_GREENHOUSE_PROGRAM"
+    ],
+    "test_postanchor_n": 3,
+    "training_only_scaling": {
+      "response_iqr": 1.556006155525367,
+      "response_sd": 1.0796279377430673,
+      "baseline_tercile_cuts": [
+        0.9744781244499396,
+        2.171526216161759
+      ],
+      "time_tercile_cuts_days": [
+        56.0,
+        90.0
+      ],
+      "ood_medians": [
+        1.867640533795082,
+        4.04305126783455
+      ],
+      "ood_iqrs": [
+        1.9279377644158564,
+        1.3261904370501854
+      ],
+      "ood_train95_cut": 1.4602085018164939,
+      "threshold_source": "outer_training_clusters_only"
+    }
+  },
+  {
+    "model": "original_P1_2D_ALR_hierarchy_priors_preserved",
+    "training_clusters": [
+      "FEIZI_SLUDGE_NP_CLAY_2018",
+      "FLORIDA_AS_GREENHOUSE_PROGRAM",
+      "P1V12_081_Cr_pH_incubation_150d",
+      "UNIQUE_BP005",
+      "UNIQUE_JHM2014_ASPB"
+    ],
+    "n_states": 62,
+    "input_sha256": "63c6a0dffe4884b54255351f53860a6e95b9db6faaa8a2786292a016b05d30ef",
+    "model_graph_sha256": "0173f1a0e127a82064c0f4d1552f28ca1eeae963cce5ef8e1d9b0a8705f0bcdb",
+    "draws": 2000,
+    "tune": 1000,
+    "chains": 4,
+    "seed": 202610072,
+    "target_accept": 0.95,
+    "seconds": 115.15613532066345,
+    "pymc": "5.28.5",
+    "arviz": "0.23.4",
+    "nutpie": "0.16.11",
+    "training_anchors_in_likelihood": true,
+    "heldout_anchors_used_only_in_prediction": true,
+    "holdout_or_wetland_used_in_fitting": false,
+    "convergence": {
+      "divergences": 0,
+      "max_rhat": 1.0025881368,
+      "min_ess_bulk": 1609.3429702818,
+      "min_ess_tail": 909.4165751326,
+      "minimum_bfmi": 0.7993917314030073,
+      "chains": 4,
+      "draws_per_chain": 2000,
+      "gate_passed": true
+    },
+    "test_name": "fold_3",
+    "test_programs": [
+      "N25_010_Cd_compost_calcareous_soil_incubation"
+    ],
+    "test_postanchor_n": 20,
+    "training_only_scaling": {
+      "response_iqr": 2.3999898506603503,
+      "response_sd": 1.3636309813851886,
+      "baseline_tercile_cuts": [
+        1.334713829926882,
+        2.705630315779363
+      ],
+      "time_tercile_cuts_days": [
+        48.19999999999998,
+        182.62499999999966
+      ],
+      "ood_medians": [
+        2.219843357797086,
+        4.51085950651685
+      ],
+      "ood_iqrs": [
+        2.1795163503965855,
+        1.840182015898833
+      ],
+      "ood_train95_cut": 1.4442191502913004,
+      "threshold_source": "outer_training_clusters_only"
+    }
+  },
+  {
+    "model": "original_P1_2D_ALR_hierarchy_priors_preserved",
+    "training_clusters": [
+      "FEIZI_SLUDGE_NP_CLAY_2018",
+      "FLORIDA_AS_GREENHOUSE_PROGRAM",
+      "N25_010_Cd_compost_calcareous_soil_incubation",
+      "UNIQUE_BP005",
+      "UNIQUE_JHM2014_ASPB"
+    ],
+    "n_states": 68,
+    "input_sha256": "a3847fb3617a56ba5311b166e20f742655fa9e2f43834d7d813d0270f99f3733",
+    "model_graph_sha256": "0173f1a0e127a82064c0f4d1552f28ca1eeae963cce5ef8e1d9b0a8705f0bcdb",
+    "draws": 2000,
+    "tune": 1000,
+    "chains": 4,
+    "seed": 202610073,
+    "target_accept": 0.95,
+    "seconds": 174.4150104522705,
+    "pymc": "5.28.5",
+    "arviz": "0.23.4",
+    "nutpie": "0.16.11",
+    "training_anchors_in_likelihood": true,
+    "heldout_anchors_used_only_in_prediction": true,
+    "holdout_or_wetland_used_in_fitting": false,
+    "convergence": {
+      "divergences": 0,
+      "max_rhat": 1.0023926275,
+      "min_ess_bulk": 2370.4119503045,
+      "min_ess_tail": 1698.6864632665,
+      "minimum_bfmi": 0.7806226442792026,
+      "chains": 4,
+      "draws_per_chain": 2000,
+      "gate_passed": true
+    },
+    "test_name": "fold_4",
+    "test_programs": [
+      "P1V12_081_Cr_pH_incubation_150d"
+    ],
+    "test_postanchor_n": 15,
+    "training_only_scaling": {
+      "response_iqr": 2.1534740523701155,
+      "response_sd": 1.2825655752593175,
+      "baseline_tercile_cuts": [
+        0.9744781244499396,
+        2.489195119824132
+      ],
+      "time_tercile_cuts_days": [
+        56.0,
+        182.625
+      ],
+      "ood_medians": [
+        1.867640533795082,
+        4.060443010546419
+      ],
+      "ood_iqrs": [
+        2.165989150649385,
+        1.4036861038317596
+      ],
+      "ood_train95_cut": 1.5820253388296548,
+      "threshold_source": "outer_training_clusters_only"
+    }
+  },
+  {
+    "model": "original_P1_2D_ALR_hierarchy_priors_preserved",
+    "training_clusters": [
+      "FEIZI_SLUDGE_NP_CLAY_2018",
+      "FLORIDA_AS_GREENHOUSE_PROGRAM",
+      "N25_010_Cd_compost_calcareous_soil_incubation",
+      "P1V12_081_Cr_pH_incubation_150d",
+      "UNIQUE_JHM2014_ASPB"
+    ],
+    "n_states": 84,
+    "input_sha256": "092df4f6de8e774d78fbb9de324374302682d4492160451235deeb377a7b9de1",
+    "model_graph_sha256": "0173f1a0e127a82064c0f4d1552f28ca1eeae963cce5ef8e1d9b0a8705f0bcdb",
+    "draws": 2000,
+    "tune": 1000,
+    "chains": 4,
+    "seed": 202610074,
+    "target_accept": 0.95,
+    "seconds": 142.79385471343994,
+    "pymc": "5.28.5",
+    "arviz": "0.23.4",
+    "nutpie": "0.16.11",
+    "training_anchors_in_likelihood": true,
+    "heldout_anchors_used_only_in_prediction": true,
+    "holdout_or_wetland_used_in_fitting": false,
+    "convergence": {
+      "divergences": 0,
+      "max_rhat": 1.0050192215,
+      "min_ess_bulk": 1848.998539108,
+      "min_ess_tail": 984.4896477154,
+      "minimum_bfmi": 0.8403258494509326,
+      "chains": 4,
+      "draws_per_chain": 2000,
+      "gate_passed": true
+    },
+    "test_name": "fold_5",
+    "test_programs": [
+      "UNIQUE_BP005"
+    ],
+    "test_postanchor_n": 1,
+    "training_only_scaling": {
+      "response_iqr": 1.9129531691842843,
+      "response_sd": 1.2834772795413139,
+      "baseline_tercile_cuts": [
+        0.9744781244499396,
+        2.171526216161759
+      ],
+      "time_tercile_cuts_days": [
+        56.0,
+        182.62499999999977
+      ],
+      "ood_medians": [
+        1.867640533795082,
+        4.532599493153256
+      ],
+      "ood_iqrs": [
+        1.9279377644158564,
+        2.0455399900041544
+      ],
+      "ood_train95_cut": 1.4499930854670264,
+      "threshold_source": "outer_training_clusters_only"
+    }
+  },
+  {
+    "model": "original_P1_2D_ALR_hierarchy_priors_preserved",
+    "training_clusters": [
+      "FEIZI_SLUDGE_NP_CLAY_2018",
+      "FLORIDA_AS_GREENHOUSE_PROGRAM",
+      "N25_010_Cd_compost_calcareous_soil_incubation",
+      "P1V12_081_Cr_pH_incubation_150d",
+      "UNIQUE_BP005"
+    ],
+    "n_states": 68,
+    "input_sha256": "93845334756751a8ebcad60ce0cbc4688319ecdb9075884db42c7c5d1a557091",
+    "model_graph_sha256": "0173f1a0e127a82064c0f4d1552f28ca1eeae963cce5ef8e1d9b0a8705f0bcdb",
+    "draws": 2000,
+    "tune": 1000,
+    "chains": 4,
+    "seed": 202610075,
+    "target_accept": 0.95,
+    "seconds": 196.9151005744934,
+    "pymc": "5.28.5",
+    "arviz": "0.23.4",
+    "nutpie": "0.16.11",
+    "training_anchors_in_likelihood": true,
+    "heldout_anchors_used_only_in_prediction": true,
+    "holdout_or_wetland_used_in_fitting": false,
+    "convergence": {
+      "divergences": 0,
+      "max_rhat": 1.0017591282,
+      "min_ess_bulk": 3017.2314922012,
+      "min_ess_tail": 1590.0149120936,
+      "minimum_bfmi": 0.8050895559097503,
+      "chains": 4,
+      "draws_per_chain": 2000,
+      "gate_passed": true
+    },
+    "test_name": "fold_6",
+    "test_programs": [
+      "UNIQUE_JHM2014_ASPB"
+    ],
+    "test_postanchor_n": 9,
+    "training_only_scaling": {
+      "response_iqr": 2.377328773812808,
+      "response_sd": 1.3254970313811563,
+      "baseline_tercile_cuts": [
+        1.6981696390155938,
+        2.648126638983767
+      ],
+      "time_tercile_cuts_days": [
+        56.0,
+        90.0
+      ],
+      "ood_medians": [
+        2.219843357797086,
+        4.04305126783455
+      ],
+      "ood_iqrs": [
+        1.8030463692762062,
+        1.3261904370501854
+      ],
+      "ood_train95_cut": 1.9635534137666595,
+      "threshold_source": "outer_training_clusters_only"
+    }
+  }
+]

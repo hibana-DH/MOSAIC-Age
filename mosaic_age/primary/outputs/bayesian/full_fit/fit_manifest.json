@@ -1,0 +1,38 @@
+{
+  "model": "original_P1_2D_ALR_hierarchy_priors_preserved",
+  "training_clusters": [
+    "FEIZI_SLUDGE_NP_CLAY_2018",
+    "FLORIDA_AS_GREENHOUSE_PROGRAM",
+    "N25_010_Cd_compost_calcareous_soil_incubation",
+    "P1V12_081_Cr_pH_incubation_150d",
+    "UNIQUE_BP005",
+    "UNIQUE_JHM2014_ASPB"
+  ],
+  "n_states": 86,
+  "input_sha256": "4c1117bfb9b7eb056b54aa4345540987d105602ad521947c09b0ace27d567336",
+  "draws": 2000,
+  "tune": 1000,
+  "chains": 4,
+  "seed": 20261019,
+  "target_accept": 0.95,
+  "seconds": 121.16125988960266,
+  "pymc": "5.28.5",
+  "arviz": "0.23.4",
+  "nutpie": "0.16.11",
+  "training_anchors_in_likelihood": true,
+  "heldout_anchors_used_only_in_prediction": true,
+  "holdout_or_wetland_used_in_fitting": false,
+  "convergence": {
+    "divergences": 0,
+    "max_rhat": 1.0024320919,
+    "min_ess_bulk": 2380.3537046369,
+    "min_ess_tail": 2077.5507675025,
+    "minimum_bfmi": 0.7731940889655357,
+    "chains": 4,
+    "draws_per_chain": 2000,
+    "gate_passed": true
+  },
+  "original_run_response_hash": "f50fb1d4d1179f2385322e87d4848a5eb769ae1272ffa6badb83e657e09519fd",
+  "model_graph_sha256": "0173f1a0e127a82064c0f4d1552f28ca1eeae963cce5ef8e1d9b0a8705f0bcdb",
+  "provenance_note": "Full graph-input and model-AST digests added after execution; input data and posterior unchanged"
+}

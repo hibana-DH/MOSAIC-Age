@@ -1,0 +1,18 @@
+{
+  "P1_improved_seven_step_fractionation": {
+    "Residual": "stable",
+    "Organic": "intermediate",
+    "Mineral": "intermediate",
+    "Humic": "intermediate",
+    "CaCO3": "intermediate",
+    "Exchangeable": "labile",
+    "Dissolved": "labile"
+  },
+  "Tessier_sequential_extraction": {
+    "EX1": "labile",
+    "CB2": "intermediate",
+    "FM3": "intermediate",
+    "OB4": "intermediate",
+    "RS5": "stable"
+  }
+}

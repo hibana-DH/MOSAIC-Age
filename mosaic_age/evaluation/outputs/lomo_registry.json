@@ -1,0 +1,100 @@
+[
+  {
+    "metal": "As",
+    "excluded_programs": [
+      "FLORIDA_AS_GREENHOUSE_PROGRAM"
+    ],
+    "training_programs": [
+      "FEIZI_SLUDGE_NP_CLAY_2018",
+      "N25_010_Cd_compost_calcareous_soil_incubation",
+      "P1V12_081_Cr_pH_incubation_150d",
+      "UNIQUE_BP005",
+      "UNIQUE_JHM2014_ASPB"
+    ],
+    "fit_reused": "identical primary LOCO split"
+  },
+  {
+    "metal": "Cd",
+    "excluded_programs": [
+      "FEIZI_SLUDGE_NP_CLAY_2018",
+      "N25_010_Cd_compost_calcareous_soil_incubation",
+      "UNIQUE_BP005"
+    ],
+    "training_programs": [
+      "FLORIDA_AS_GREENHOUSE_PROGRAM",
+      "P1V12_081_Cr_pH_incubation_150d",
+      "UNIQUE_JHM2014_ASPB"
+    ],
+    "fit_reused": false
+  },
+  {
+    "metal": "Cr",
+    "excluded_programs": [
+      "P1V12_081_Cr_pH_incubation_150d"
+    ],
+    "training_programs": [
+      "FEIZI_SLUDGE_NP_CLAY_2018",
+      "FLORIDA_AS_GREENHOUSE_PROGRAM",
+      "N25_010_Cd_compost_calcareous_soil_incubation",
+      "UNIQUE_BP005",
+      "UNIQUE_JHM2014_ASPB"
+    ],
+    "fit_reused": "identical primary LOCO split"
+  },
+  {
+    "metal": "Cu",
+    "excluded_programs": [
+      "FEIZI_SLUDGE_NP_CLAY_2018"
+    ],
+    "training_programs": [
+      "FLORIDA_AS_GREENHOUSE_PROGRAM",
+      "N25_010_Cd_compost_calcareous_soil_incubation",
+      "P1V12_081_Cr_pH_incubation_150d",
+      "UNIQUE_BP005",
+      "UNIQUE_JHM2014_ASPB"
+    ],
+    "fit_reused": "identical primary LOCO split"
+  },
+  {
+    "metal": "Ni",
+    "excluded_programs": [
+      "FEIZI_SLUDGE_NP_CLAY_2018"
+    ],
+    "training_programs": [
+      "FLORIDA_AS_GREENHOUSE_PROGRAM",
+      "N25_010_Cd_compost_calcareous_soil_incubation",
+      "P1V12_081_Cr_pH_incubation_150d",
+      "UNIQUE_BP005",
+      "UNIQUE_JHM2014_ASPB"
+    ],
+    "fit_reused": "identical primary LOCO split"
+  },
+  {
+    "metal": "Pb",
+    "excluded_programs": [
+      "UNIQUE_JHM2014_ASPB"
+    ],
+    "training_programs": [
+      "FEIZI_SLUDGE_NP_CLAY_2018",
+      "FLORIDA_AS_GREENHOUSE_PROGRAM",
+      "N25_010_Cd_compost_calcareous_soil_incubation",
+      "P1V12_081_Cr_pH_incubation_150d",
+      "UNIQUE_BP005"
+    ],
+    "fit_reused": "identical primary LOCO split"
+  },
+  {
+    "metal": "Zn",
+    "excluded_programs": [
+      "FEIZI_SLUDGE_NP_CLAY_2018"
+    ],
+    "training_programs": [
+      "FLORIDA_AS_GREENHOUSE_PROGRAM",
+      "N25_010_Cd_compost_calcareous_soil_incubation",
+      "P1V12_081_Cr_pH_incubation_150d",
+      "UNIQUE_BP005",
+      "UNIQUE_JHM2014_ASPB"
+    ],
+    "fit_reused": "identical primary LOCO split"
+  }
+]

@@ -1,0 +1,362 @@
+[
+  {
+    "model": "original_P1_2D_ALR_hierarchy_priors_preserved",
+    "training_clusters": [
+      "N25_010_Cd_compost_calcareous_soil_incubation",
+      "P1V12_081_Cr_pH_incubation_150d",
+      "UNIQUE_BP005",
+      "UNIQUE_JHM2014_ASPB"
+    ],
+    "n_states": 62,
+    "input_sha256": "08f4038656029873c9d7874920c6cf56753897c6a83adb47b6babac0191fd81e",
+    "model_graph_sha256": "0173f1a0e127a82064c0f4d1552f28ca1eeae963cce5ef8e1d9b0a8705f0bcdb",
+    "draws": 2000,
+    "tune": 1000,
+    "chains": 4,
+    "seed": 202610170,
+    "target_accept": 0.99,
+    "seconds": 154.46878814697266,
+    "pymc": "5.28.5",
+    "arviz": "0.23.4",
+    "nutpie": "0.16.11",
+    "training_anchors_in_likelihood": true,
+    "heldout_anchors_used_only_in_prediction": true,
+    "holdout_or_wetland_used_in_fitting": false,
+    "convergence": {
+      "divergences": 0,
+      "max_rhat": 1.0040697611,
+      "min_ess_bulk": 1789.4602495646,
+      "min_ess_tail": 1667.2335221517,
+      "minimum_bfmi": 0.862791994082161,
+      "chains": 4,
+      "draws_per_chain": 2000,
+      "gate_passed": true
+    },
+    "test_name": "fold_1",
+    "test_programs": [
+      "FEIZI_SLUDGE_NP_CLAY_2018"
+    ],
+    "test_postanchor_n": 16,
+    "training_only_scaling": {
+      "response_iqr": 1.752814931452218,
+      "response_sd": 1.4820843522815534,
+      "baseline_tercile_cuts": [
+        -0.16856062373315567,
+        2.096423044568296
+      ],
+      "time_tercile_cuts_days": [
+        56.0,
+        112.0
+      ],
+      "ood_medians": [
+        0.02688415858094889,
+        4.04305126783455
+      ],
+      "ood_iqrs": [
+        2.7903120009550104,
+        1.583292632329778
+      ],
+      "ood_train95_cut": 1.2402064445062875,
+      "threshold_source": "outer_training_clusters_only"
+    },
+    "selected_fit_folder": "fold_1_target99",
+    "initial_diagnostics": {
+      "divergences": 1,
+      "max_rhat": 1.0025842768,
+      "min_ess_bulk": 1927.9742638639,
+      "min_ess_tail": 1517.8375215298,
+      "minimum_bfmi": 0.8930701736489806,
+      "chains": 4,
+      "draws_per_chain": 2000,
+      "gate_passed": false
+    }
+  },
+  {
+    "model": "original_P1_2D_ALR_hierarchy_priors_preserved",
+    "training_clusters": [
+      "FEIZI_SLUDGE_NP_CLAY_2018",
+      "P1V12_081_Cr_pH_incubation_150d",
+      "UNIQUE_BP005",
+      "UNIQUE_JHM2014_ASPB"
+    ],
+    "n_states": 58,
+    "input_sha256": "fe8ae66465b03902a83afefa861c64207412c2c921cf759b3207b43b3d7b4bad",
+    "model_graph_sha256": "0173f1a0e127a82064c0f4d1552f28ca1eeae963cce5ef8e1d9b0a8705f0bcdb",
+    "draws": 2000,
+    "tune": 1000,
+    "chains": 4,
+    "seed": 202610171,
+    "target_accept": 0.95,
+    "seconds": 86.124027967453,
+    "pymc": "5.28.5",
+    "arviz": "0.23.4",
+    "nutpie": "0.16.11",
+    "training_anchors_in_likelihood": true,
+    "heldout_anchors_used_only_in_prediction": true,
+    "holdout_or_wetland_used_in_fitting": false,
+    "convergence": {
+      "divergences": 0,
+      "max_rhat": 1.0034154489,
+      "min_ess_bulk": 1377.7174149067,
+      "min_ess_tail": 602.5137595386,
+      "minimum_bfmi": 0.7862406768312905,
+      "chains": 4,
+      "draws_per_chain": 2000,
+      "gate_passed": true
+    },
+    "test_name": "fold_2",
+    "test_programs": [
+      "N25_010_Cd_compost_calcareous_soil_incubation"
+    ],
+    "test_postanchor_n": 20,
+    "training_only_scaling": {
+      "response_iqr": 1.978620790568349,
+      "response_sd": 1.5113471935784781,
+      "baseline_tercile_cuts": [
+        -0.3991695120230905,
+        2.096423044568296
+      ],
+      "time_tercile_cuts_days": [
+        39.53333333333333,
+        92.0
+      ],
+      "ood_medians": [
+        -0.010039593146195402,
+        4.052326863947547
+      ],
+      "ood_iqrs": [
+        3.1509194040384734,
+        1.5629904968847979
+      ],
+      "ood_train95_cut": 0.8975357822827539,
+      "threshold_source": "outer_training_clusters_only"
+    },
+    "selected_fit_folder": "fold_2",
+    "initial_diagnostics": {
+      "divergences": 0,
+      "max_rhat": 1.0034154489,
+      "min_ess_bulk": 1377.7174149067,
+      "min_ess_tail": 602.5137595386,
+      "minimum_bfmi": 0.7862406768312905,
+      "chains": 4,
+      "draws_per_chain": 2000,
+      "gate_passed": true
+    }
+  },
+  {
+    "model": "original_P1_2D_ALR_hierarchy_priors_preserved",
+    "training_clusters": [
+      "FEIZI_SLUDGE_NP_CLAY_2018",
+      "N25_010_Cd_compost_calcareous_soil_incubation",
+      "UNIQUE_BP005",
+      "UNIQUE_JHM2014_ASPB"
+    ],
+    "n_states": 64,
+    "input_sha256": "ae07101bf4ffc2f9fa61a4d80d4552d9a5f8f2c2ed6bf8ebd092f0b910b8e5c0",
+    "model_graph_sha256": "0173f1a0e127a82064c0f4d1552f28ca1eeae963cce5ef8e1d9b0a8705f0bcdb",
+    "draws": 2000,
+    "tune": 1000,
+    "chains": 4,
+    "seed": 202610172,
+    "target_accept": 0.99,
+    "seconds": 183.20705580711365,
+    "pymc": "5.28.5",
+    "arviz": "0.23.4",
+    "nutpie": "0.16.11",
+    "training_anchors_in_likelihood": true,
+    "heldout_anchors_used_only_in_prediction": true,
+    "holdout_or_wetland_used_in_fitting": false,
+    "convergence": {
+      "divergences": 0,
+      "max_rhat": 1.0019530629,
+      "min_ess_bulk": 2233.9451558139,
+      "min_ess_tail": 1293.6957285659,
+      "minimum_bfmi": 0.7602148555752872,
+      "chains": 4,
+      "draws_per_chain": 2000,
+      "gate_passed": true
+    },
+    "test_name": "fold_3",
+    "test_programs": [
+      "P1V12_081_Cr_pH_incubation_150d"
+    ],
+    "test_postanchor_n": 15,
+    "training_only_scaling": {
+      "response_iqr": 1.5562479093094672,
+      "response_sd": 1.378152624668589,
+      "baseline_tercile_cuts": [
+        -0.7934845266492736,
+        0.17896209908881533
+      ],
+      "time_tercile_cuts_days": [
+        56.0,
+        92.0
+      ],
+      "ood_medians": [
+        -0.23321629109369657,
+        4.04305126783455
+      ],
+      "ood_iqrs": [
+        3.414406786601801,
+        1.326190437050188
+      ],
+      "ood_train95_cut": 1.0584347953480522,
+      "threshold_source": "outer_training_clusters_only"
+    },
+    "selected_fit_folder": "fold_3_target99",
+    "initial_diagnostics": {
+      "divergences": 1,
+      "max_rhat": 1.0024968951,
+      "min_ess_bulk": 2534.2021989892,
+      "min_ess_tail": 1883.8095393721,
+      "minimum_bfmi": 0.8023907390955021,
+      "chains": 4,
+      "draws_per_chain": 2000,
+      "gate_passed": false
+    }
+  },
+  {
+    "model": "original_P1_2D_ALR_hierarchy_priors_preserved",
+    "training_clusters": [
+      "FEIZI_SLUDGE_NP_CLAY_2018",
+      "N25_010_Cd_compost_calcareous_soil_incubation",
+      "P1V12_081_Cr_pH_incubation_150d",
+      "UNIQUE_JHM2014_ASPB"
+    ],
+    "n_states": 80,
+    "input_sha256": "fc2480afac7e05bc7da137eab22c0a010e9f2b993341417c27fd7ebde6e802c1",
+    "model_graph_sha256": "0173f1a0e127a82064c0f4d1552f28ca1eeae963cce5ef8e1d9b0a8705f0bcdb",
+    "draws": 2000,
+    "tune": 1000,
+    "chains": 4,
+    "seed": 202610173,
+    "target_accept": 0.95,
+    "seconds": 78.48560810089111,
+    "pymc": "5.28.5",
+    "arviz": "0.23.4",
+    "nutpie": "0.16.11",
+    "training_anchors_in_likelihood": true,
+    "heldout_anchors_used_only_in_prediction": true,
+    "holdout_or_wetland_used_in_fitting": false,
+    "convergence": {
+      "divergences": 0,
+      "max_rhat": 1.0019974131,
+      "min_ess_bulk": 1611.2786815206,
+      "min_ess_tail": 909.025374516,
+      "minimum_bfmi": 0.8392160514672603,
+      "chains": 4,
+      "draws_per_chain": 2000,
+      "gate_passed": true
+    },
+    "test_name": "fold_4",
+    "test_programs": [
+      "UNIQUE_BP005"
+    ],
+    "test_postanchor_n": 1,
+    "training_only_scaling": {
+      "response_iqr": 1.171045074242066,
+      "response_sd": 1.0559588566280367,
+      "baseline_tercile_cuts": [
+        -0.7934845266492736,
+        -0.12920298950154738
+      ],
+      "time_tercile_cuts_days": [
+        29.0,
+        112.0
+      ],
+      "ood_medians": [
+        -0.23321629109369657,
+        4.060443010546419
+      ],
+      "ood_iqrs": [
+        0.9853318229452358,
+        1.6499840068284501
+      ],
+      "ood_train95_cut": 2.6519279645834826,
+      "threshold_source": "outer_training_clusters_only"
+    },
+    "selected_fit_folder": "fold_4",
+    "initial_diagnostics": {
+      "divergences": 0,
+      "max_rhat": 1.0019974131,
+      "min_ess_bulk": 1611.2786815206,
+      "min_ess_tail": 909.025374516,
+      "minimum_bfmi": 0.8392160514672603,
+      "chains": 4,
+      "draws_per_chain": 2000,
+      "gate_passed": true
+    }
+  },
+  {
+    "model": "original_P1_2D_ALR_hierarchy_priors_preserved",
+    "training_clusters": [
+      "FEIZI_SLUDGE_NP_CLAY_2018",
+      "N25_010_Cd_compost_calcareous_soil_incubation",
+      "P1V12_081_Cr_pH_incubation_150d",
+      "UNIQUE_BP005"
+    ],
+    "n_states": 64,
+    "input_sha256": "c12fca5e5d1fd00e616dfbcbe82b219b5ca3c7d584fe4e3efc4760a554d4a405",
+    "model_graph_sha256": "0173f1a0e127a82064c0f4d1552f28ca1eeae963cce5ef8e1d9b0a8705f0bcdb",
+    "draws": 2000,
+    "tune": 1000,
+    "chains": 4,
+    "seed": 202610174,
+    "target_accept": 0.95,
+    "seconds": 93.82527804374695,
+    "pymc": "5.28.5",
+    "arviz": "0.23.4",
+    "nutpie": "0.16.11",
+    "training_anchors_in_likelihood": true,
+    "heldout_anchors_used_only_in_prediction": true,
+    "holdout_or_wetland_used_in_fitting": false,
+    "convergence": {
+      "divergences": 0,
+      "max_rhat": 1.0015971183,
+      "min_ess_bulk": 2860.3250622819,
+      "min_ess_tail": 1301.3539472754,
+      "minimum_bfmi": 0.729286051743264,
+      "chains": 4,
+      "draws_per_chain": 2000,
+      "gate_passed": true
+    },
+    "test_name": "fold_5",
+    "test_programs": [
+      "UNIQUE_JHM2014_ASPB"
+    ],
+    "test_postanchor_n": 9,
+    "training_only_scaling": {
+      "response_iqr": 1.6851033872986172,
+      "response_sd": 1.4018483935021375,
+      "baseline_tercile_cuts": [
+        -0.5263933795732022,
+        1.1282476747545132
+      ],
+      "time_tercile_cuts_days": [
+        29.0,
+        56.0
+      ],
+      "ood_medians": [
+        -0.1360407213028706,
+        4.04305126783455
+      ],
+      "ood_iqrs": [
+        3.041326741046057,
+        0.693147180559945
+      ],
+      "ood_train95_cut": 2.8328900141647435,
+      "threshold_source": "outer_training_clusters_only"
+    },
+    "selected_fit_folder": "fold_5",
+    "initial_diagnostics": {
+      "divergences": 0,
+      "max_rhat": 1.0015971183,
+      "min_ess_bulk": 2860.3250622819,
+      "min_ess_tail": 1301.3539472754,
+      "minimum_bfmi": 0.729286051743264,
+      "chains": 4,
+      "draws_per_chain": 2000,
+      "gate_passed": true
+    }
+  }
+]

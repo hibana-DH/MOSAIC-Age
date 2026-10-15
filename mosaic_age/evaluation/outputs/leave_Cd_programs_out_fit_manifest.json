@@ -1,0 +1,64 @@
+[
+  {
+    "model": "original_P1_2D_ALR_hierarchy_priors_preserved",
+    "training_clusters": [
+      "FLORIDA_AS_GREENHOUSE_PROGRAM",
+      "P1V12_081_Cr_pH_incubation_150d",
+      "UNIQUE_JHM2014_ASPB"
+    ],
+    "n_states": 40,
+    "input_sha256": "eb47222748035c508dcdd2b3a286998dbaa183a043925e80d3bf62d57b9ad21d",
+    "model_graph_sha256": "0173f1a0e127a82064c0f4d1552f28ca1eeae963cce5ef8e1d9b0a8705f0bcdb",
+    "draws": 2000,
+    "tune": 1000,
+    "chains": 4,
+    "seed": 202610270,
+    "target_accept": 0.95,
+    "seconds": 82.844064950943,
+    "pymc": "5.28.5",
+    "arviz": "0.23.4",
+    "nutpie": "0.16.11",
+    "training_anchors_in_likelihood": true,
+    "heldout_anchors_used_only_in_prediction": true,
+    "holdout_or_wetland_used_in_fitting": false,
+    "convergence": {
+      "divergences": 0,
+      "max_rhat": 1.0028335005,
+      "min_ess_bulk": 1833.1192129521,
+      "min_ess_tail": 2056.329751382,
+      "minimum_bfmi": 0.8471840143896102,
+      "chains": 4,
+      "draws_per_chain": 2000,
+      "gate_passed": true
+    },
+    "test_name": "Cd",
+    "test_programs": [
+      "FEIZI_SLUDGE_NP_CLAY_2018",
+      "N25_010_Cd_compost_calcareous_soil_incubation",
+      "UNIQUE_BP005"
+    ],
+    "test_postanchor_n": 25,
+    "training_only_scaling": {
+      "response_iqr": 4.052786069227486,
+      "response_sd": 2.0026886261085206,
+      "baseline_tercile_cuts": [
+        0.1789620990888164,
+        2.455959122237513
+      ],
+      "time_tercile_cuts_days": [
+        150.00000000000003,
+        231.0
+      ],
+      "ood_medians": [
+        1.1282476747545147,
+        5.44673737166631
+      ],
+      "ood_iqrs": [
+        3.4094382367260825,
+        0.9358778651494601
+      ],
+      "ood_train95_cut": 2.8573692668748674,
+      "threshold_source": "outer_training_clusters_only"
+    }
+  }
+]
