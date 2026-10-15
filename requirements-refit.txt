@@ -1,0 +1,10 @@
+# Original full-fit environment; Python 3.12
+numpy==2.4.6
+pandas==3.0.6
+pymc==5.28.5
+pytensor==2.38.3
+nutpie==0.16.11
+arviz==0.23.4
+xarray==2026.7.0
+h5netcdf==1.8.1
+scipy==1.18.1

@@ -1,0 +1,692 @@
+{
+  "software": "MOSAIC-Age",
+  "version": "1.3.0",
+  "release_date": "2026-10-15",
+  "scope": "Numerical algorithms and minimum supporting inputs; no plotting code or figures.",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 90,
+      "sha256": "6ef939c80ff31359c5c5dfc34db6a97d418f13fe18cc201160efdde4c4f09686",
+      "role": "immutable"
+    },
+    {
+      "path": ".github/workflows/reproduce.yml",
+      "bytes": 392,
+      "sha256": "c46bc9d8224445313f62a7fe2b7c8d88ca34e49a47e0146c40343a3c30120083",
+      "role": "immutable"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 157,
+      "sha256": "788f84c1dc4c0e13239228366137578e5a17f4502dfa2c2242643e4108faae84",
+      "role": "immutable"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 461,
+      "sha256": "6c225e68e03f80c6b01a2262f099e9022db93f51a2943fbd00d33b03c317539e",
+      "role": "immutable"
+    },
+    {
+      "path": "CITATION.cff",
+      "bytes": 832,
+      "sha256": "e497c494d9cd5559e4099c2243dc723041d2532a2f193afbcf650ff9263c0ed4",
+      "role": "immutable"
+    },
+    {
+      "path": "docs/DATA.md",
+      "bytes": 8559,
+      "sha256": "0130a97fad692f7c4b1331f6db74ebe9e695f9315b4d44ebb5b2968975e51935",
+      "role": "immutable"
+    },
+    {
+      "path": "docs/MODEL.md",
+      "bytes": 6662,
+      "sha256": "48025b47f8107f6ce7d4f12694a1a61756b6085213a0a52ea84824842134bf4d",
+      "role": "immutable"
+    },
+    {
+      "path": "docs/REPRODUCIBILITY.md",
+      "bytes": 3400,
+      "sha256": "0cdbd99faa18fb9ef314065b53fa75c4d119df9dfec05657dc007879c58113ae",
+      "role": "immutable"
+    },
+    {
+      "path": "examples/anchors.csv",
+      "bytes": 96,
+      "sha256": "a79ce32a1dd01ed3402d0d1061234a1d1fa479b49af6f206812410fd3a52ba79",
+      "role": "immutable"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1080,
+      "sha256": "0a7f64332477eed9943c2219fa7251d357cc8de078139488fe8f66d74c753bca",
+      "role": "immutable"
+    },
+    {
+      "path": "mosaic_age/__init__.py",
+      "bytes": 166,
+      "sha256": "b6c71785bdbb9d9849adef34f77b5bce6fa5c7ba3e8334adf6a7a25b4362d8af",
+      "role": "immutable"
+    },
+    {
+      "path": "mosaic_age/api.py",
+      "bytes": 2489,
+      "sha256": "40b6984b1d1d9c2d77e70facaab6e9f950adfb9abdf7ffef83705e607dfae907",
+      "role": "immutable"
+    },
+    {
+      "path": "mosaic_age/auxiliary/__init__.py",
+      "bytes": 38,
+      "sha256": "297f873ba95dfca79b0fe9c72461cc659f33861bc42bd443ba79967a266a7f1a",
+      "role": "immutable"
+    },
+    {
+      "path": "mosaic_age/auxiliary/fit_models.py",
+      "bytes": 9267,
+      "sha256": "a2d69f88429594e06d8ec1f26ccddca883f534e0719b4de724e9ce133fbf5a14",
+      "role": "immutable"
+    },
+    {
+      "path": "mosaic_age/auxiliary/inputs/compatible_P1_states_and_exposure.csv",
+      "bytes": 72584,
+      "sha256": "4a95b8a96767f8e76fc621d536ded8bec8f09a387ef7188570be3565887bba36",
+      "role": "immutable"
+    },
+    {
+      "path": "mosaic_age/auxiliary/inputs/verified_exposure_sources.csv",
+      "bytes": 1749,
+      "sha256": "dcabc0f89499adb093a75c2846336ec0a786582a718ae66bc1e3a7d92e667098",
+      "role": "immutable"
+    },
+    {
+      "path": "mosaic_age/auxiliary/verify_models.py",
+      "bytes": 7376,
+      "sha256": "01fc3ecfc563a77219160f333fc83944cd2c41bbba3e093396155a2c8465ccf8",
+      "role": "immutable"
+    },
+    {
+      "path": "mosaic_age/evaluation/__init__.py",
+      "bytes": 38,
+      "sha256": "297f873ba95dfca79b0fe9c72461cc659f33861bc42bd443ba79967a266a7f1a",
+      "role": "immutable"
+    },
+    {
+      "path": "mosaic_age/evaluation/compute_metrics.py",
+      "bytes": 16665,
+      "sha256": "3d2cd45b5aac343dbe5a15d6ebcffd1851d5eaf6ab773fe5e56495c7877f37c1",
+      "role": "immutable"
+    },
+    {
+      "path": "mosaic_age/evaluation/inputs/additional_Tang_family_source_components.csv",
+      "bytes": 33176,
+      "sha256": "fd95d578b21ecc7b473f12aab64f851a4f0b7fc2f171b62fd93db6e6975c30eb",
+      "role": "immutable"
+    },
+    {
+      "path": "mosaic_age/evaluation/inputs/additional_Tang_family_states.csv",
+      "bytes": 8485,
+      "sha256": "9d5f4555871891c5cf4027b2a7304dc6a7b5bd1088739b73a7e95d5c9056f2d8",
+      "role": "immutable"
+    },
+    {
+      "path": "mosaic_age/evaluation/inputs/additional_Tang_table_verification.csv",
+      "bytes": 6172,
+      "sha256": "bbd3fca2366dcb0ac5bb8d865dfa3076c55cc9169b3864829b70b8aab74d87f8",
+      "role": "immutable"
+    },
+    {
+      "path": "mosaic_age/evaluation/inputs/N25_010_low_dose_ND_source_table.csv",
+      "bytes": 5177,
+      "sha256": "d087d2ce5d6b29f6e012a5893c46698efd1a190df47d3d50e61b359594fbba0d",
+      "role": "immutable"
+    },
+    {
+      "path": "mosaic_age/evaluation/outputs/carbonate_to_labile_fit_manifest.json",
+      "bytes": 10865,
+      "sha256": "8339c1e10b5c87c0e9cb8b6134c25951d988424bf950acc54ab9f3af6941427e",
+      "role": "regenerated_output"
+    },
+    {
+      "path": "mosaic_age/evaluation/outputs/carbonate_to_labile_predictions.csv",
+      "bytes": 72552,
+      "sha256": "5d3f9f39f9c436d599c6a72e73f984301a1d2511a676f40c78ec6819bceffaa2",
+      "role": "regenerated_output"
+    },
+    {
+      "path": "mosaic_age/evaluation/outputs/exclude_marginal_means_fit_manifest.json",
+      "bytes": 10485,
+      "sha256": "e39a5aac562943d46a2ff71e3ff177b9678477a48d9614b941b10b624422d7b7",
+      "role": "regenerated_output"
+    },
+    {
+      "path": "mosaic_age/evaluation/outputs/exclude_marginal_means_predictions.csv",
+      "bytes": 69581,
+      "sha256": "7cd6a04923f67ce67b053fb4966603e46c10a10584f7dadc69a071c9543bc114",
+      "role": "regenerated_output"
+    },
+    {
+      "path": "mosaic_age/evaluation/outputs/leave_Cd_programs_out_fit_manifest.json",
+      "bytes": 1812,
+      "sha256": "c1c4f65cf537fecf39924b33aff5b21e4c61b0c15a6ff61b78aa1ca0370f6533",
+      "role": "regenerated_output"
+    },
+    {
+      "path": "mosaic_age/evaluation/outputs/lomo_predictions.csv",
+      "bytes": 73392,
+      "sha256": "813ef544966f531bc9014613a48eb5a169d5ec228f6a13ef9691fbfbfc79622e",
+      "role": "regenerated_output"
+    },
+    {
+      "path": "mosaic_age/evaluation/outputs/lomo_registry.json",
+      "bytes": 2525,
+      "sha256": "d92cd9422c7cde799a053baf7834bfc6ced6c1a7ea30897f3703dfbd68b93662",
+      "role": "regenerated_output"
+    },
+    {
+      "path": "mosaic_age/evaluation/outputs/quality_support_by_program.csv",
+      "bytes": 2065,
+      "sha256": "95aead462506599d5723fbc4d846aeb1127137d7352724ba1791096fbdc2ed33",
+      "role": "regenerated_output"
+    },
+    {
+      "path": "mosaic_age/evaluation/paired_diagnostics.py",
+      "bytes": 6728,
+      "sha256": "abea67771416d753b56e85f6983dec07ff648608dcb8e588da46b4415c60b698",
+      "role": "immutable"
+    },
+    {
+      "path": "mosaic_age/evaluation/run_sensitivity_fits.py",
+      "bytes": 7186,
+      "sha256": "c9f7044f356d394a28e4b58d5b78937652dad5a187da07f3aa1464432a77d3ff",
+      "role": "immutable"
+    },
+    {
+      "path": "mosaic_age/holdout/__init__.py",
+      "bytes": 38,
+      "sha256": "297f873ba95dfca79b0fe9c72461cc659f33861bc42bd443ba79967a266a7f1a",
+      "role": "immutable"
+    },
+    {
+      "path": "mosaic_age/holdout/rebuild_holdout.py",
+      "bytes": 7467,
+      "sha256": "3ef345f0b7e159d0cbb21ad30c810b54a0b0b9463c99889dd8b2f5f5ed6bfacd",
+      "role": "immutable"
+    },
+    {
+      "path": "mosaic_age/holdout/score_holdout.py",
+      "bytes": 8608,
+      "sha256": "63a8419a90f01805cef7aa4e0d6d7ef835c72d99a44091a7d96d9c7e06d50ea6",
+      "role": "immutable"
+    },
+    {
+      "path": "mosaic_age/holdout/source_data/fixed_role_crosswalk.json",
+      "bytes": 417,
+      "sha256": "fa67dce7157d6bb60e838cd73109cb3b6a74b0ea8a5c7b03d5475e1b1be9cda5",
+      "role": "immutable"
+    },
+    {
+      "path": "mosaic_age/holdout/source_data/formal_registry_for_overlap.csv",
+      "bytes": 4275,
+      "sha256": "b4ea76bb573b08363579fa2470f19102bf609d71f95f2a2ac8b4842e520230f0",
+      "role": "immutable"
+    },
+    {
+      "path": "mosaic_age/holdout/source_data/holdout_selected_raw.csv",
+      "bytes": 1209099,
+      "sha256": "1739e03b012b9f352239cd967c3aec609010e5548e483298f2b325365e18b6fe",
+      "role": "immutable"
+    },
+    {
+      "path": "mosaic_age/multidomain/__init__.py",
+      "bytes": 81,
+      "sha256": "9dbc86a95db123ee43a60e2e8250bfab74f13841fe6837a646b570c6a80c4b6f",
+      "role": "immutable"
+    },
+    {
+      "path": "mosaic_age/multidomain/baseline_core/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "role": "immutable"
+    },
+    {
+      "path": "mosaic_age/multidomain/baseline_core/evaluation_contract.py",
+      "bytes": 5017,
+      "sha256": "8481121539bb0af2381dd6a731d72e9aef5732edb01d3ead101cc641e8073f19",
+      "role": "immutable"
+    },
+    {
+      "path": "mosaic_age/multidomain/baseline_core/model.py",
+      "bytes": 21599,
+      "sha256": "7a960c5529c5f712424127b9ed02e5545b767d5954272089811dc29053765ba8",
+      "role": "immutable"
+    },
+    {
+      "path": "mosaic_age/multidomain/inputs/archived_scalar_predictions.csv",
+      "bytes": 377315,
+      "sha256": "9000d843196800a8cf42609aa5e30b14ff71439c84384c7d931d1519c438ee3e",
+      "role": "immutable"
+    },
+    {
+      "path": "mosaic_age/multidomain/inputs/baseline_training_records.csv",
+      "bytes": 7958467,
+      "sha256": "77184b056e75c737d10c30f2720bff15450e599daab585fda384a6a807c8a280",
+      "role": "immutable"
+    },
+    {
+      "path": "mosaic_age/multidomain/run_baseline.py",
+      "bytes": 15450,
+      "sha256": "106d4a577a2954deeda37380c8d24a5aa89c8105d9072d13f05169bcb4979c58",
+      "role": "immutable"
+    },
+    {
+      "path": "mosaic_age/primary/__init__.py",
+      "bytes": 38,
+      "sha256": "297f873ba95dfca79b0fe9c72461cc659f33861bc42bd443ba79967a266a7f1a",
+      "role": "immutable"
+    },
+    {
+      "path": "mosaic_age/primary/evaluate_bayesian.py",
+      "bytes": 12217,
+      "sha256": "4bd21e9c964b86016ed172e594b195bcb35842e15f3648ebae0948dba3e3c14e",
+      "role": "immutable"
+    },
+    {
+      "path": "mosaic_age/primary/evaluate_saved.py",
+      "bytes": 5453,
+      "sha256": "4f82a09e845f4977cb7ae7c1dd331a39352a4241bbf11ce7ff8954b76b1c4cd3",
+      "role": "immutable"
+    },
+    {
+      "path": "mosaic_age/primary/inputs/formal_p1_source_components_frozen.csv",
+      "bytes": 2733263,
+      "sha256": "1ee4aa68f42863ac6ace629a977a330df0c6f2ff0224259dc4c52e1a9d907fae",
+      "role": "immutable"
+    },
+    {
+      "path": "mosaic_age/primary/inputs/formal_p1_vectors_frozen.csv",
+      "bytes": 250006,
+      "sha256": "233cd8b1dc3af1346d1ac8fc9e6f5d7383b724893d326c99adbaf8c64f593ada",
+      "role": "immutable"
+    },
+    {
+      "path": "mosaic_age/primary/inputs/wetland_120d_observations.csv",
+      "bytes": 801,
+      "sha256": "8315169fb15ea91575aaa62260aad4dbb782c891618a7695f60ddf6b8b5ecf8f",
+      "role": "immutable"
+    },
+    {
+      "path": "mosaic_age/primary/inputs/wetland_40_states.csv",
+      "bytes": 9950,
+      "sha256": "976c4289484cade99b63a6240036cdb0d99458e084c967d7cb6a6d4469df4e95",
+      "role": "immutable"
+    },
+    {
+      "path": "mosaic_age/primary/metrics.py",
+      "bytes": 3215,
+      "sha256": "31e5fffcaa5eed933dea746d21824eac4cdbe6d136a71e081fd3e82e1c85fcb8",
+      "role": "immutable"
+    },
+    {
+      "path": "mosaic_age/primary/outputs/bayesian/fold_1/convergence.json",
+      "bytes": 223,
+      "sha256": "cb18b3d0d720d23cc32e839e263676575536082900319b5940f6bfd807dd5f48",
+      "role": "regenerated_output"
+    },
+    {
+      "path": "mosaic_age/primary/outputs/bayesian/fold_1/fit_manifest.json",
+      "bytes": 1274,
+      "sha256": "4e6c6d3303d7d1d2d0aff64562d2a9f0b5ee1f95570faf0d7873933356a98728",
+      "role": "regenerated_output"
+    },
+    {
+      "path": "mosaic_age/primary/outputs/bayesian/fold_1/parameter_summary.csv",
+      "bytes": 9558,
+      "sha256": "ca99e2cc8e246e4ba5353213bfadd094d7765734c05e2ed2d769fbb9d1d79a3d",
+      "role": "regenerated_output"
+    },
+    {
+      "path": "mosaic_age/primary/outputs/bayesian/fold_1/runtime_parameters.json",
+      "bytes": 395167,
+      "sha256": "23d4f9ab26ecb288e281fccb5a242c017a56da30603771a6c8bc529718bd1fbb",
+      "role": "regenerated_output"
+    },
+    {
+      "path": "mosaic_age/primary/outputs/bayesian/fold_2/convergence.json",
+      "bytes": 222,
+      "sha256": "24be8d7e790ebde1d9360150af9a9291283e09210eb85d47575ebbac96a6ff0d",
+      "role": "regenerated_output"
+    },
+    {
+      "path": "mosaic_age/primary/outputs/bayesian/fold_2/fit_manifest.json",
+      "bytes": 1269,
+      "sha256": "4cd46b97c0d8612829c7ce87e4c3a27913f917dad8d35104075f93e518bc25dc",
+      "role": "regenerated_output"
+    },
+    {
+      "path": "mosaic_age/primary/outputs/bayesian/fold_2/parameter_summary.csv",
+      "bytes": 10204,
+      "sha256": "12805d89fd7caac2b44abda55027ae44883076dac824851d060f141dc01613ff",
+      "role": "regenerated_output"
+    },
+    {
+      "path": "mosaic_age/primary/outputs/bayesian/fold_2/runtime_parameters.json",
+      "bytes": 394609,
+      "sha256": "b1968e7995dda7a2f8e4ae344f94d305bf61c1dd053606302a9ff3bde971d85f",
+      "role": "regenerated_output"
+    },
+    {
+      "path": "mosaic_age/primary/outputs/bayesian/fold_3/convergence.json",
+      "bytes": 222,
+      "sha256": "e632d89ef2dd302956a83b2024b9d1e8be1b26aa5c41a2a7bf06cae4f6a4f278",
+      "role": "regenerated_output"
+    },
+    {
+      "path": "mosaic_age/primary/outputs/bayesian/fold_3/fit_manifest.json",
+      "bytes": 1253,
+      "sha256": "c5a65feb66eafb528df98b9f755f1b26a36fff69195e7d8a02ddd3e4b225c1d9",
+      "role": "regenerated_output"
+    },
+    {
+      "path": "mosaic_age/primary/outputs/bayesian/fold_3/parameter_summary.csv",
+      "bytes": 10462,
+      "sha256": "921b4afe31c4b13858af08089685ec85c14be4ce916f0b2783e838e57340240a",
+      "role": "regenerated_output"
+    },
+    {
+      "path": "mosaic_age/primary/outputs/bayesian/fold_3/runtime_parameters.json",
+      "bytes": 394768,
+      "sha256": "c135187bae17a389735f5a749f6e1bdc7a7c8c70e41aa494f999c9126db21f12",
+      "role": "regenerated_output"
+    },
+    {
+      "path": "mosaic_age/primary/outputs/bayesian/fold_4/convergence.json",
+      "bytes": 222,
+      "sha256": "0c679d7770ec849f08619aabef5dd94813da9e0a27f2a8757d5b0b6129e9ed0f",
+      "role": "regenerated_output"
+    },
+    {
+      "path": "mosaic_age/primary/outputs/bayesian/fold_4/fit_manifest.json",
+      "bytes": 1267,
+      "sha256": "78a20d5c8098a5dbfc3d88bf42dcc73b88d5d0fe5bf644abdf29f39e0d7d5018",
+      "role": "regenerated_output"
+    },
+    {
+      "path": "mosaic_age/primary/outputs/bayesian/fold_4/parameter_summary.csv",
+      "bytes": 10211,
+      "sha256": "4bceeed4f1cc2b2353b7d0a15942c4b994c823862c67e5871680ed7b7bb04ff5",
+      "role": "regenerated_output"
+    },
+    {
+      "path": "mosaic_age/primary/outputs/bayesian/fold_4/runtime_parameters.json",
+      "bytes": 395767,
+      "sha256": "d7122df3c5df3a75a2809d1821973b81508aae79b2d02c7d789c3aa6bd189408",
+      "role": "regenerated_output"
+    },
+    {
+      "path": "mosaic_age/primary/outputs/bayesian/fold_5/convergence.json",
+      "bytes": 223,
+      "sha256": "ceb97efdaef811275e67eb6fbcafddcd2f8e3d9fe741bfe7c184d4c4dac0b109",
+      "role": "regenerated_output"
+    },
+    {
+      "path": "mosaic_age/primary/outputs/bayesian/fold_5/fit_manifest.json",
+      "bytes": 1286,
+      "sha256": "348b959192cb840eb955a6eccb11cfcb14af7336c8ad2bb3ab59afd7473f5353",
+      "role": "regenerated_output"
+    },
+    {
+      "path": "mosaic_age/primary/outputs/bayesian/fold_5/parameter_summary.csv",
+      "bytes": 10590,
+      "sha256": "219ea3e2c146a70212914ffdbbda1beb3f5b5c61f69005800a5ae16184c51a0d",
+      "role": "regenerated_output"
+    },
+    {
+      "path": "mosaic_age/primary/outputs/bayesian/fold_5/runtime_parameters.json",
+      "bytes": 395537,
+      "sha256": "bd68d94015b811cf1218097734670800b9520c208c3f7bbf92b31d58a45be403",
+      "role": "regenerated_output"
+    },
+    {
+      "path": "mosaic_age/primary/outputs/bayesian/fold_6/convergence.json",
+      "bytes": 222,
+      "sha256": "eb1c1866fc4fb72f5cb2fc50c92e5a7d7474feca8c9c9af4ee1f6fe34a0fcc65",
+      "role": "regenerated_output"
+    },
+    {
+      "path": "mosaic_age/primary/outputs/bayesian/fold_6/fit_manifest.json",
+      "bytes": 1279,
+      "sha256": "4ba67d56c85a06583f29c9afc3bd38c2fc7c2e352e72451c2dd4aeec658259d6",
+      "role": "regenerated_output"
+    },
+    {
+      "path": "mosaic_age/primary/outputs/bayesian/fold_6/parameter_summary.csv",
+      "bytes": 10280,
+      "sha256": "62cee396dce8218afa2a2edaaac461643c73e7784ba238a0b1907aef469edd11",
+      "role": "regenerated_output"
+    },
+    {
+      "path": "mosaic_age/primary/outputs/bayesian/fold_6/runtime_parameters.json",
+      "bytes": 394107,
+      "sha256": "aa3d52596335d60ecb8db92933b3f26b2954a0fda5a55d4f6a75c538e52744b0",
+      "role": "regenerated_output"
+    },
+    {
+      "path": "mosaic_age/primary/outputs/bayesian/frozen_runtime_parameters.json",
+      "bytes": 394882,
+      "sha256": "7426d548acc35c0f40af63e2aa028629d4ff5f6965745d31069fcbcc21eba834",
+      "role": "regenerated_output"
+    },
+    {
+      "path": "mosaic_age/primary/outputs/bayesian/full_fit/convergence.json",
+      "bytes": 223,
+      "sha256": "882bae7076648c5b04c64d0e426f332149e1faf17347f89dc287fe4da8721911",
+      "role": "regenerated_output"
+    },
+    {
+      "path": "mosaic_age/primary/outputs/bayesian/full_fit/fit_manifest.json",
+      "bytes": 1307,
+      "sha256": "520ec382245687f345413826b2a50f7585171f0c9a8d1998c56c1457d755356a",
+      "role": "regenerated_output"
+    },
+    {
+      "path": "mosaic_age/primary/outputs/bayesian/full_fit/parameter_summary.csv",
+      "bytes": 11713,
+      "sha256": "21dc3280979f754743772a997ed1b4a01631c3151ec306270f36a75b9dbb62d7",
+      "role": "regenerated_output"
+    },
+    {
+      "path": "mosaic_age/primary/p1_bayesian_runtime.py",
+      "bytes": 1930,
+      "sha256": "94da21ba815a22ae248754848c85e77afd2ef29a0c8eecd6f336d92108539979",
+      "role": "immutable"
+    },
+    {
+      "path": "mosaic_age/primary/prepare_inputs.py",
+      "bytes": 8363,
+      "sha256": "68dbf2cc028fc62acd16996a076a0bce59f1ade6b12109490c2406893621541a",
+      "role": "immutable"
+    },
+    {
+      "path": "mosaic_age/primary/run_bayesian.py",
+      "bytes": 9705,
+      "sha256": "4a07cd96eb0a007b7c34a66a996262eb67315f800e2c2d0604511b10cc01d85e",
+      "role": "immutable"
+    },
+    {
+      "path": "mosaic_age/wetland/__init__.py",
+      "bytes": 38,
+      "sha256": "297f873ba95dfca79b0fe9c72461cc659f33861bc42bd443ba79967a266a7f1a",
+      "role": "immutable"
+    },
+    {
+      "path": "mosaic_age/wetland/data/wetland_120d_endpoints_historical.csv",
+      "bytes": 4016,
+      "sha256": "1c6ba165ba5ca32ee1e3f1fbbf2afb2054c3dfabcde8e62aa3c74881c3e362d9",
+      "role": "immutable"
+    },
+    {
+      "path": "predict.py",
+      "bytes": 1325,
+      "sha256": "65db1577803401a3160a35f8fc91a12b5de053dd8967147b506128b8057bc7a5",
+      "role": "immutable"
+    },
+    {
+      "path": "README.md",
+      "bytes": 6639,
+      "sha256": "2346c31d89d80ca85db9f4a91724da23223e3ef58a99c36620935758cc14cbb0",
+      "role": "immutable"
+    },
+    {
+      "path": "README_zh.md",
+      "bytes": 3232,
+      "sha256": "75cff57a2f999353810a95007257a8a91e0742313f097c68701ab56afd39de1b",
+      "role": "immutable"
+    },
+    {
+      "path": "reference/auxiliary/cluster_equal_metrics.csv",
+      "bytes": 2439,
+      "sha256": "93dadcf334cf5280ee1173f10e31d9bb79a1d868d825a947dbc99375e847cc7c",
+      "role": "immutable"
+    },
+    {
+      "path": "reference/auxiliary/fold_fits.json",
+      "bytes": 11682,
+      "sha256": "30efbd088332f008818b593ab31faa32258d2cba6273fc096894065fa0816bcd",
+      "role": "immutable"
+    },
+    {
+      "path": "reference/auxiliary/nested_predictions.csv",
+      "bytes": 238766,
+      "sha256": "ee73c7212ac471a5baeabfaee249a3810c1910e3b59f6fbd8e746d96487e1650",
+      "role": "immutable"
+    },
+    {
+      "path": "reference/evaluation/120d_version_protocol_metrics.csv",
+      "bytes": 753,
+      "sha256": "4eb8872b0c2b13603b375db5e5f9bbac6c2e2df5cd65712dab33f7a7f4b4cde8",
+      "role": "immutable"
+    },
+    {
+      "path": "reference/evaluation/additional_family_predictions.csv",
+      "bytes": 6064,
+      "sha256": "2fbe450fec781a28423d16fc0c7b4c84823fcc93b8faa9256ca62c201ff726cb",
+      "role": "immutable"
+    },
+    {
+      "path": "reference/evaluation/all_evaluation_levels.csv",
+      "bytes": 5850,
+      "sha256": "2da89e03f759e91c10015f1b7043dd216ad24b8417cea700b7f2713ee561162b",
+      "role": "immutable"
+    },
+    {
+      "path": "reference/evaluation/fifth_120d_paired_block_sensitivity.csv",
+      "bytes": 1371,
+      "sha256": "a630bbe7e80dbe35d376c92aa22563a6c68182c5fcada34ce709a4393461b5f2",
+      "role": "immutable"
+    },
+    {
+      "path": "reference/evaluation/fifth_metric_CI_all_levels.csv",
+      "bytes": 14231,
+      "sha256": "ae1f069e14ce95db4f8b1a1cba452e953b607241ec6b304ac849a15b8be0c474",
+      "role": "immutable"
+    },
+    {
+      "path": "reference/evaluation/multilevel_calibration.csv",
+      "bytes": 4859,
+      "sha256": "0bb4c0948bef65db5383bbcb7ec37b65c54edfe89df7d621f476418935a78da9",
+      "role": "immutable"
+    },
+    {
+      "path": "reference/evaluation/nested_paired_cluster_comparisons.csv",
+      "bytes": 480,
+      "sha256": "3621d96610b0b222a27544266354799d5b2612b7db618b4f343147ed4d78c315",
+      "role": "immutable"
+    },
+    {
+      "path": "reference/evaluation/sensitivity_metric_summary.csv",
+      "bytes": 5301,
+      "sha256": "d9aae83fcb8ee79a99ba6c7a38f9a5abd4904577e4ea8689ecc6390d030f782f",
+      "role": "immutable"
+    },
+    {
+      "path": "reference/multidomain/prospective_domain_cluster_equal_summary.csv",
+      "bytes": 10859,
+      "sha256": "7c16fe578afa01c461fad7a4c5ac25ae64895f224ea1a5c948146228564016e0",
+      "role": "immutable"
+    },
+    {
+      "path": "reference/multidomain/retrospective_inventory_domain_cluster_equal_summary.csv",
+      "bytes": 15487,
+      "sha256": "56924d63bc1f2ba2def5c394cb91592bbe1bdca809f396ae4a5f3bc16be6119c",
+      "role": "immutable"
+    },
+    {
+      "path": "reference/multidomain/scope_counts.csv",
+      "bytes": 1197,
+      "sha256": "880c00dedfa2b5b98da0a35cfebdfae2b3564b7962bf44b39f5cb4744194a9bb",
+      "role": "immutable"
+    },
+    {
+      "path": "reference/primary/p1_loco_predictions.csv",
+      "bytes": 220503,
+      "sha256": "6ca5fba7a8f891607b7ee34a36421604cba6e67293e4f2470956ba9ef81f3e75",
+      "role": "immutable"
+    },
+    {
+      "path": "reference/primary/wetland_120d_primary_predictions.csv",
+      "bytes": 2528,
+      "sha256": "e9e51b06de57e25c720318233785b873aeaee7cf166cce4a92ce1eeab992d00b",
+      "role": "immutable"
+    },
+    {
+      "path": "reference/primary/wetland_40_primary_predictions.csv",
+      "bytes": 10102,
+      "sha256": "e1a8b168b89e88ec0c65ce817286de0f08386a09d5444c5f1081040d9856ddc5",
+      "role": "immutable"
+    },
+    {
+      "path": "refit.py",
+      "bytes": 2674,
+      "sha256": "186281b9eb07e9d30c898e074c37cf96d96111625119c7b38c4d6abf88f0fef6",
+      "role": "immutable"
+    },
+    {
+      "path": "reproduce.py",
+      "bytes": 1678,
+      "sha256": "79212be7e0d4e69e18fcf5e59075797242bb695e7250f9e38353c131ae92b500",
+      "role": "immutable"
+    },
+    {
+      "path": "requirements-refit.txt",
+      "bytes": 179,
+      "sha256": "f26f64aa73c1cf590446ac5196671e8683c8c62252f6108841b68c71c19272f3",
+      "role": "immutable"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 79,
+      "sha256": "be84a5e7df711c7754426205ae150d5e7ca6bd5c1950c97c9cb6d387ab73a58b",
+      "role": "immutable"
+    },
+    {
+      "path": "tests/test_prediction.py",
+      "bytes": 1573,
+      "sha256": "2a8e42b645b0b4359766421afb1d4c5b65359da45e155bc590b85d3c95ffdf78",
+      "role": "immutable"
+    },
+    {
+      "path": "verification_environment.json",
+      "bytes": 1055,
+      "sha256": "af394a00af6193bf6fd8eb5c0080274a6015983bea27082e628f4eacd9ba01f5",
+      "role": "immutable"
+    },
+    {
+      "path": "verify.py",
+      "bytes": 9583,
+      "sha256": "488da119bd8d4387866e5edfac2ab28ec79414b79f5a8b959dacbfc634e14004",
+      "role": "immutable"
+    }
+  ]
+}

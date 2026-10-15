@@ -1,0 +1,7 @@
+version,metric,estimate,q025,q975,concentration_blocks,endpoints,programs,resamples,scope
+historical_saturating_M0,delta_RMSE,-3.905102769985458e-06,-0.0006033973800841919,0.0008722242798352431,4,8,1,256,descriptive within-program concentration-block resampling; paired Cu/Zn preserved; not between-program CI
+historical_saturating_M0,delta_MAE,-3.999621814299026e-16,-0.000853929135673125,0.000853929135672125,4,8,1,256,descriptive within-program concentration-block resampling; paired Cu/Zn preserved; not between-program CI
+historical_saturating_M0,delta_MSE,-3.394610554355705e-06,-0.0007070853229330056,0.000757099417854475,4,8,1,256,descriptive within-program concentration-block resampling; paired Cu/Zn preserved; not between-program CI
+six_program_primary,delta_RMSE,0.016663816599614856,-0.055368674896940195,0.10055628408441081,4,8,1,256,descriptive within-program concentration-block resampling; paired Cu/Zn preserved; not between-program CI
+six_program_primary,delta_MAE,0.05444133002721911,-2.42861286636753e-17,0.10888266005443825,4,8,1,256,descriptive within-program concentration-block resampling; paired Cu/Zn preserved; not between-program CI
+six_program_primary,delta_MSE,0.014763197034539311,-0.06161585766391238,0.09730772117264579,4,8,1,256,descriptive within-program concentration-block resampling; paired Cu/Zn preserved; not between-program CI

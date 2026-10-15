@@ -1,0 +1,530 @@
+[
+  {
+    "holdout_cluster": "N25_010_Cd_compost_calcareous_soil_incubation",
+    "model": "M0",
+    "training_programs": 3,
+    "training_states": 25,
+    "scored_states": 20,
+    "linear_coefficients": 1,
+    "time_rate_parameters": 1,
+    "k": 0.04294487988789272,
+    "coefficient_names": [
+      "time"
+    ],
+    "coefficients": [
+      -1.452365194064572
+    ],
+    "scales": {
+      "E": [
+        6.398594934535208,
+        1.3243363434847744
+      ],
+      "pH": [
+        6.0,
+        2.52042
+      ]
+    },
+    "pH_training_programs": 3,
+    "pH_enabled": true,
+    "residual_variance": 1.3373927412465294,
+    "between_program_slope_variance": 0.0
+  },
+  {
+    "holdout_cluster": "N25_010_Cd_compost_calcareous_soil_incubation",
+    "model": "M1",
+    "training_programs": 3,
+    "training_states": 25,
+    "scored_states": 20,
+    "linear_coefficients": 2,
+    "time_rate_parameters": 1,
+    "k": 0.04294487988789272,
+    "coefficient_names": [
+      "time",
+      "time_E_XE"
+    ],
+    "coefficients": [
+      -1.5329152677383469,
+      -0.0651366130785215
+    ],
+    "scales": {
+      "E": [
+        6.398594934535208,
+        1.3243363434847744
+      ],
+      "pH": [
+        6.0,
+        2.52042
+      ]
+    },
+    "pH_training_programs": 3,
+    "pH_enabled": true,
+    "residual_variance": 1.2907500578466562,
+    "between_program_slope_variance": 0.0
+  },
+  {
+    "holdout_cluster": "N25_010_Cd_compost_calcareous_soil_incubation",
+    "model": "M2",
+    "training_programs": 3,
+    "training_states": 25,
+    "scored_states": 20,
+    "linear_coefficients": 3,
+    "time_rate_parameters": 1,
+    "k": 0.04294487988789272,
+    "coefficient_names": [
+      "time",
+      "time_E_XE",
+      "time_E_pH"
+    ],
+    "coefficients": [
+      -1.7147306158121316,
+      -0.07230629593205098,
+      0.1823050443889035
+    ],
+    "scales": {
+      "E": [
+        6.398594934535208,
+        1.3243363434847744
+      ],
+      "pH": [
+        6.0,
+        2.52042
+      ]
+    },
+    "pH_training_programs": 3,
+    "pH_enabled": true,
+    "residual_variance": 1.0712673445903682,
+    "between_program_slope_variance": 0.0
+  },
+  {
+    "holdout_cluster": "N25_010_Cd_compost_calcareous_soil_incubation",
+    "model": "M3",
+    "training_programs": 3,
+    "training_states": 25,
+    "scored_states": 20,
+    "linear_coefficients": 4,
+    "time_rate_parameters": 1,
+    "k": 0.04294487988789272,
+    "coefficient_names": [
+      "time",
+      "time_E_XE",
+      "time_E_pH",
+      "time_E_XE_squared"
+    ],
+    "coefficients": [
+      -1.4203803787523483,
+      -0.10611309370214099,
+      0.18244034386655122,
+      -0.0833691479929965
+    ],
+    "scales": {
+      "E": [
+        6.398594934535208,
+        1.3243363434847744
+      ],
+      "pH": [
+        6.0,
+        2.52042
+      ]
+    },
+    "pH_training_programs": 3,
+    "pH_enabled": true,
+    "residual_variance": 1.0451704931361212,
+    "between_program_slope_variance": 1.7016563203729298
+  },
+  {
+    "holdout_cluster": "P1V12_081_Cr_pH_incubation_150d",
+    "model": "M0",
+    "training_programs": 3,
+    "training_states": 30,
+    "scored_states": 15,
+    "linear_coefficients": 1,
+    "time_rate_parameters": 1,
+    "k": 0.03821892620633119,
+    "coefficient_names": [
+      "time"
+    ],
+    "coefficients": [
+      -0.8689223735622379
+    ],
+    "scales": {
+      "E": [
+        3.4339872044851463,
+        1.6754709091729012
+      ],
+      "pH": [
+        7.6,
+        0.6933593745109544
+      ]
+    },
+    "pH_training_programs": 3,
+    "pH_enabled": true,
+    "residual_variance": 1.075420066149779,
+    "between_program_slope_variance": 0.0
+  },
+  {
+    "holdout_cluster": "P1V12_081_Cr_pH_incubation_150d",
+    "model": "M1",
+    "training_programs": 3,
+    "training_states": 30,
+    "scored_states": 15,
+    "linear_coefficients": 2,
+    "time_rate_parameters": 1,
+    "k": 0.03821892620633119,
+    "coefficient_names": [
+      "time",
+      "time_E_XE"
+    ],
+    "coefficients": [
+      -1.1491618459704698,
+      0.06746810002885356
+    ],
+    "scales": {
+      "E": [
+        3.4339872044851463,
+        1.6754709091729012
+      ],
+      "pH": [
+        7.6,
+        0.6933593745109544
+      ]
+    },
+    "pH_training_programs": 3,
+    "pH_enabled": true,
+    "residual_variance": 0.9364176412227357,
+    "between_program_slope_variance": 0.0
+  },
+  {
+    "holdout_cluster": "P1V12_081_Cr_pH_incubation_150d",
+    "model": "M2",
+    "training_programs": 3,
+    "training_states": 30,
+    "scored_states": 15,
+    "linear_coefficients": 3,
+    "time_rate_parameters": 1,
+    "k": 0.03821892620633119,
+    "coefficient_names": [
+      "time",
+      "time_E_XE",
+      "time_E_pH"
+    ],
+    "coefficients": [
+      -1.136423646025589,
+      0.07060100698461558,
+      0.007021926640106442
+    ],
+    "scales": {
+      "E": [
+        3.4339872044851463,
+        1.6754709091729012
+      ],
+      "pH": [
+        7.6,
+        0.6933593745109544
+      ]
+    },
+    "pH_training_programs": 3,
+    "pH_enabled": true,
+    "residual_variance": 0.9363222323204217,
+    "between_program_slope_variance": 0.0
+  },
+  {
+    "holdout_cluster": "P1V12_081_Cr_pH_incubation_150d",
+    "model": "M3",
+    "training_programs": 3,
+    "training_states": 30,
+    "scored_states": 15,
+    "linear_coefficients": 4,
+    "time_rate_parameters": 1,
+    "k": 0.03821892620633119,
+    "coefficient_names": [
+      "time",
+      "time_E_XE",
+      "time_E_pH",
+      "time_E_XE_squared"
+    ],
+    "coefficients": [
+      -1.1337755868905202,
+      0.3867123776494472,
+      0.025724368329881654,
+      -0.14668120497378517
+    ],
+    "scales": {
+      "E": [
+        3.4339872044851463,
+        1.6754709091729012
+      ],
+      "pH": [
+        7.6,
+        0.6933593745109544
+      ]
+    },
+    "pH_training_programs": 3,
+    "pH_enabled": true,
+    "residual_variance": 0.6043315795311838,
+    "between_program_slope_variance": 1.8156872336833594
+  },
+  {
+    "holdout_cluster": "UNIQUE_BP005",
+    "model": "M0",
+    "training_programs": 3,
+    "training_states": 44,
+    "scored_states": 1,
+    "linear_coefficients": 1,
+    "time_rate_parameters": 1,
+    "k": 0.04825522042741279,
+    "coefficient_names": [
+      "time"
+    ],
+    "coefficients": [
+      -0.831198320261173
+    ],
+    "scales": {
+      "E": [
+        5.017279836814924,
+        2.0479377638800917
+      ],
+      "pH": [
+        7.6,
+        0.14826000000000078
+      ]
+    },
+    "pH_training_programs": 3,
+    "pH_enabled": true,
+    "residual_variance": 0.8615664291108157,
+    "between_program_slope_variance": 0.0
+  },
+  {
+    "holdout_cluster": "UNIQUE_BP005",
+    "model": "M1",
+    "training_programs": 3,
+    "training_states": 44,
+    "scored_states": 1,
+    "linear_coefficients": 2,
+    "time_rate_parameters": 1,
+    "k": 0.04825522042741279,
+    "coefficient_names": [
+      "time",
+      "time_E_XE"
+    ],
+    "coefficients": [
+      -0.583443373401515,
+      -0.13515646225298955
+    ],
+    "scales": {
+      "E": [
+        5.017279836814924,
+        2.0479377638800917
+      ],
+      "pH": [
+        7.6,
+        0.14826000000000078
+      ]
+    },
+    "pH_training_programs": 3,
+    "pH_enabled": true,
+    "residual_variance": 0.6717286756862336,
+    "between_program_slope_variance": 0.0
+  },
+  {
+    "holdout_cluster": "UNIQUE_BP005",
+    "model": "M2",
+    "training_programs": 3,
+    "training_states": 44,
+    "scored_states": 1,
+    "linear_coefficients": 3,
+    "time_rate_parameters": 1,
+    "k": 0.04825522042741279,
+    "coefficient_names": [
+      "time",
+      "time_E_XE",
+      "time_E_pH"
+    ],
+    "coefficients": [
+      -0.395592990704138,
+      -0.09494149219132214,
+      0.008319791839129124
+    ],
+    "scales": {
+      "E": [
+        5.017279836814924,
+        2.0479377638800917
+      ],
+      "pH": [
+        7.6,
+        0.14826000000000078
+      ]
+    },
+    "pH_training_programs": 3,
+    "pH_enabled": true,
+    "residual_variance": 0.5693677436737551,
+    "between_program_slope_variance": 0.0
+  },
+  {
+    "holdout_cluster": "UNIQUE_BP005",
+    "model": "M3",
+    "training_programs": 3,
+    "training_states": 44,
+    "scored_states": 1,
+    "linear_coefficients": 4,
+    "time_rate_parameters": 1,
+    "k": 0.04825522042741279,
+    "coefficient_names": [
+      "time",
+      "time_E_XE",
+      "time_E_pH",
+      "time_E_XE_squared"
+    ],
+    "coefficients": [
+      -0.5250973119216216,
+      -0.13384255979222734,
+      0.007689150545755356,
+      0.06479322983803877
+    ],
+    "scales": {
+      "E": [
+        5.017279836814924,
+        2.0479377638800917
+      ],
+      "pH": [
+        7.6,
+        0.14826000000000078
+      ]
+    },
+    "pH_training_programs": 3,
+    "pH_enabled": true,
+    "residual_variance": 0.5450689519094164,
+    "between_program_slope_variance": 0.6836802889312034
+  },
+  {
+    "holdout_cluster": "UNIQUE_JHM2014_ASPB",
+    "model": "M0",
+    "training_programs": 3,
+    "training_states": 36,
+    "scored_states": 9,
+    "linear_coefficients": 1,
+    "time_rate_parameters": 1,
+    "k": 0.018988078244652633,
+    "coefficient_names": [
+      "time"
+    ],
+    "coefficients": [
+      -2.310933554119135
+    ],
+    "scales": {
+      "E": [
+        4.110873864173311,
+        3.391775258918547
+      ],
+      "pH": [
+        7.6,
+        1.2610277444300035
+      ]
+    },
+    "pH_training_programs": 3,
+    "pH_enabled": true,
+    "residual_variance": 0.7845873144501558,
+    "between_program_slope_variance": 0.0
+  },
+  {
+    "holdout_cluster": "UNIQUE_JHM2014_ASPB",
+    "model": "M1",
+    "training_programs": 3,
+    "training_states": 36,
+    "scored_states": 9,
+    "linear_coefficients": 2,
+    "time_rate_parameters": 1,
+    "k": 0.018988078244652633,
+    "coefficient_names": [
+      "time",
+      "time_E_XE"
+    ],
+    "coefficients": [
+      -2.0342217717645075,
+      -0.20608213830270564
+    ],
+    "scales": {
+      "E": [
+        4.110873864173311,
+        3.391775258918547
+      ],
+      "pH": [
+        7.6,
+        1.2610277444300035
+      ]
+    },
+    "pH_training_programs": 3,
+    "pH_enabled": true,
+    "residual_variance": 0.7083903626316874,
+    "between_program_slope_variance": 0.0
+  },
+  {
+    "holdout_cluster": "UNIQUE_JHM2014_ASPB",
+    "model": "M2",
+    "training_programs": 3,
+    "training_states": 36,
+    "scored_states": 9,
+    "linear_coefficients": 3,
+    "time_rate_parameters": 1,
+    "k": 0.018988078244652633,
+    "coefficient_names": [
+      "time",
+      "time_E_XE",
+      "time_E_pH"
+    ],
+    "coefficients": [
+      -1.9301567655386866,
+      -0.11749460882810292,
+      0.07235669731995578
+    ],
+    "scales": {
+      "E": [
+        4.110873864173311,
+        3.391775258918547
+      ],
+      "pH": [
+        7.6,
+        1.2610277444300035
+      ]
+    },
+    "pH_training_programs": 3,
+    "pH_enabled": true,
+    "residual_variance": 0.6761319618143457,
+    "between_program_slope_variance": 0.0
+  },
+  {
+    "holdout_cluster": "UNIQUE_JHM2014_ASPB",
+    "model": "M3",
+    "training_programs": 3,
+    "training_states": 36,
+    "scored_states": 9,
+    "linear_coefficients": 4,
+    "time_rate_parameters": 1,
+    "k": 0.018988078244652633,
+    "coefficient_names": [
+      "time",
+      "time_E_XE",
+      "time_E_pH",
+      "time_E_XE_squared"
+    ],
+    "coefficients": [
+      -1.7841917932458065,
+      -0.03808587945085605,
+      0.06714831473404172,
+      -0.19765231410243694
+    ],
+    "scales": {
+      "E": [
+        4.110873864173311,
+        3.391775258918547
+      ],
+      "pH": [
+        7.6,
+        1.2610277444300035
+      ]
+    },
+    "pH_training_programs": 3,
+    "pH_enabled": true,
+    "residual_variance": 0.6681597671278947,
+    "between_program_slope_variance": 3.246180327509603
+  }
+]

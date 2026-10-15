@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Please cite this software and the associated article when using MOSAIC-Age."
+type: software
+title: "MOSAIC-Age: method-compatible reference for soil metal ageing"
+version: 1.3.0
+date-released: 2026-10-15
+license: MIT
+authors:
+  - family-names: Ding
+    given-names: Hao
+  - family-names: Zhang
+    given-names: Congcong
+  - family-names: Zhu
+    given-names: Nengmin
+abstract: >-
+  A fixed-anchor reference for method-compatible soil metal ageing, with a
+  bivariate hierarchical P1 model, program-level validation and an auxiliary
+  M0-M3 exposure comparison. The distribution contains numerical algorithms
+  and the inputs needed to reproduce their evaluation; plotting code is excluded.
+keywords:
+  - soil metal ageing
+  - compositional data
+  - hierarchical Bayesian model
+  - sequential prediction

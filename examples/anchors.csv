@@ -1,0 +1,3 @@
+id,time_day,anchor_time_day,anchor_balance
+example_direct,60,0,-0.5
+example_updated,120,60,-0.8
